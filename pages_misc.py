@@ -366,4 +366,9 @@ def _partners():
 <ul>
 <li><a class="ext" href="https://kooijdaktechniek.nl/dakdekker-wateringen/" rel="noopener" target="_blank">dakdekker Wateringen</a></li>
 </ul>
+
+<h2>Leidingsystemen</h2>
+<ul>
+<li><a class="ext" href="https://www.vandijkleidingsystemen.nl/47-kabelbeschermingsbuis" rel="noopener" target="_blank">kabelbeschermingsbuis</a></li>
+</ul>
 </div>""", priority="0.3"))
