@@ -371,4 +371,9 @@ def _partners():
 <ul>
 <li><a class="ext" href="https://www.vandijkleidingsystemen.nl/47-kabelbeschermingsbuis" rel="noopener" target="_blank">kabelbeschermingsbuis</a></li>
 </ul>
+
+<h2>Overkappingen</h2>
+<ul>
+<li><a class="ext" href="https://www.doehetzelfveranda.nl/overkappingen/overkapping-aan-huis/" rel="noopener" target="_blank">Overkapping aan huis hout</a></li>
+</ul>
 </div>""", priority="0.3"))
