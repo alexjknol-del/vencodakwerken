@@ -206,6 +206,60 @@ art("hitte-en-platte-daken", "2026-08-12",
      "Mijn VerbouwPremie voor dak: https://www.vlaanderen.be/premies-voor-renovatie/mijn-verbouwpremie/mijn-verbouwpremie-voor-dak"])
 
 
+art('kleine-woning-ruimtelijker-velux-dakraam', "2026-12-10",
+    'Een kleine woning ruimtelijker laten aanvoelen met een VELUX dakraam',
+    'Hoe een VELUX dakraam een kleine woning ruimtelijker laat aanvoelen: daglicht van bovenaf, meerdere ramen en een slimme inrichting.',
+    'Niet iedere woning beschikt over grote kamers, hoge plafonds en royale raampartijen. Vooral ruimtes onder een schuin dak kunnen al snel klein en donker aanvoelen.',
+    """<p>Gelukkig hoef je niet altijd uit te bouwen om een ruimtelijker effect te creëren. Door slim gebruik te maken van natuurlijk daglicht kun je een bestaande kamer een compleet andere uitstraling geven.</p>
+<p>Een goed geplaatst VELUX dakraam kan hierin een belangrijke rol spelen.</p>
+<h2>Waarom daglicht een ruimte groter laat lijken</h2>
+<p>Een donkere kamer voelt vaak kleiner aan dan een vergelijkbare ruimte met voldoende natuurlijk daglicht. Schaduwen maken hoeken minder zichtbaar en kunnen ervoor zorgen dat wanden dichterbij lijken.</p>
+<p>Wanneer daglicht van bovenaf binnenvalt, worden andere delen van de kamer verlicht dan bij een traditioneel gevelraam.</p>
+<p>Hierdoor kan een ruimte opener en luchtiger aanvoelen, zonder dat de daadwerkelijke vloeroppervlakte verandert.</p>
+<h2>Een dakraam boven een donkere zithoek</h2>
+<p>In woningen met een schuin dak bevinden donkere plekken zich vaak aan de zijkanten van de kamer. Juist daar staan regelmatig banken, stoelen of andere meubels.</p>
+<p>Door een dakraam op een geschikte positie boven zo'n zithoek te plaatsen, krijgt deze plek meer natuurlijk licht.</p>
+<p>Combineer het daglicht met lichte wandkleuren en meubels die de lichtinval niet onnodig blokkeren.</p>
+<h2>Een kleine slaapkamer met meer uitzicht</h2>
+<p>Een compacte slaapkamer onder een schuin dak kan behoorlijk gesloten aanvoelen wanneer er weinig contact met de buitenwereld is.</p>
+<p>Een dakraam creëert een verbinding met de lucht en de omgeving. Afhankelijk van de plaatsingshoogte en dakhelling kun je ook profiteren van uitzicht op bomen, tuinen of andere delen van de omgeving.</p>
+<p>Een uitzettuimelvenster kan hierbij een interessante optie zijn. Dit type raam opent in de uitzetstand naar buiten, waardoor het zicht minder wordt belemmerd door het geopende raamgedeelte.</p>
+<h2>Slim gebruikmaken van meerdere dakramen</h2>
+<p>In een langwerpige kamer kan één dakraam ervoor zorgen dat slechts een gedeelte van de ruimte voldoende wordt verlicht.</p>
+<p>Door meerdere dakramen op verschillende posities te plaatsen, kun je het daglicht gelijkmatiger verdelen.</p>
+<p>Ook raamcombinaties kunnen interessant zijn. Denk aan twee dakramen naast elkaar of een grotere 2-in-1 of 3-in-1 oplossing.</p>
+<p>Welke combinatie geschikt is, hangt af van de beschikbare ruimte, dakconstructie en gewenste uitstraling.</p>
+<h2>Meer licht zonder extra vloeroppervlakte</h2>
+<p>Een groot voordeel van een dakraam is dat het geen extra vloeroppervlakte inneemt. Dat maakt het bijzonder interessant voor kleinere woningen waarin iedere vierkante meter telt.</p>
+<p>Je kunt bijvoorbeeld een donkere overloop veranderen in een lichtere doorgang of een compacte zolderkamer aantrekkelijker maken als thuiswerkplek.</p>
+<p>Ook boven een trapgat kan natuurlijk daglicht zorgen voor een ruimtelijk effect op meerdere delen van de woning.</p>
+<p>Bij Dakraamplaza vind je verschillende <a href="https://dakraamplaza.nl/velux-dakraam/">VELUX dakramen</a> die geschikt zijn voor uiteenlopende woonruimtes en dakconstructies.</p>
+<h2>Combineer daglicht met een slimme inrichting</h2>
+<p>Een dakraam komt het beste tot zijn recht wanneer ook de rest van het interieur rekening houdt met de lichtinval.</p>
+<p>Met enkele eenvoudige aanpassingen kun je het ruimtelijke effect versterken:</p>
+<ul>
+<li>Gebruik lichte kleuren op schuine wanden en plafonds.</li>
+<li>Plaats grote kasten buiten de directe lichtval.</li>
+<li>Kies meubels die passen bij de afmetingen van de kamer.</li>
+<li>Gebruik spiegels om licht en uitzicht te weerspiegelen.</li>
+<li>Kies raamdecoratie waarmee je de lichtinval flexibel kunt regelen.</li>
+</ul>
+<p>Voorkom tegelijkertijd dat de ruimte in de zomer te warm wordt. Vooral bij dakramen op het zuiden of westen is passende buitenzonwering het overwegen waard.</p>
+<h2>Veelgestelde vragen over dakramen in kleine woningen</h2>
+<h3>Maakt een dakraam een kamer daadwerkelijk groter?</h3>
+<p>Het vloeroppervlak verandert niet, maar extra daglicht en uitzicht kunnen ervoor zorgen dat een kamer ruimer aanvoelt.</p>
+<h3>Is één groot dakraam beter dan twee kleinere?</h3>
+<p>Niet noodzakelijk. Twee kleinere dakramen kunnen zorgen voor een gelijkmatigere lichtverdeling. Eén groot raam kan juist een indrukwekkendere lichtopening creëren.</p>
+<h3>Welke kleur kozijn past bij een kleine kamer?</h3>
+<p>Een licht of wit afgewerkt kozijn kan mooi aansluiten bij lichte wanden en plafonds. De beste keuze hangt af van de uitstraling van het interieur.</p>
+<h3>Is een dakraam boven een trapgat praktisch?</h3>
+<p>Ja, mits de dakconstructie hiervoor geschikt is. Bij een moeilijk bereikbaar raam kan elektrische bediening of bediening op zonne-energie extra gebruiksgemak bieden.</p>
+<h2>Ontdek hoeveel mogelijkheden jouw woning biedt</h2>
+<p>Ook een kleine woning kan licht, open en comfortabel aanvoelen. Met een goed gekozen dakraam benut je de bestaande ruimte beter en haal je meer natuurlijk daglicht naar binnen.</p>
+<p>Bij Dakraamplaza denken we graag met je mee over de mogelijkheden voor jouw woning. Van een compact tuimelvenster tot een uitgebreide combinatie van meerdere dakramen: er zijn verschillende manieren om meer uit jouw woonruimte te halen.</p>""",
+    ['Dakraamplaza, VELUX dakramen: https://dakraamplaza.nl/velux-dakraam/'])
+
+
 def _fmt(d):
     y, m, dd = d.split("-")
     maanden = ["januari", "februari", "maart", "april", "mei", "juni", "juli",
