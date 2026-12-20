@@ -365,6 +365,7 @@ def _partners():
 <h2>Dakdekkers</h2>
 <ul>
 <li><a class="ext" href="https://kooijdaktechniek.nl/dakdekker-wateringen/" rel="noopener" target="_blank">dakdekker Wateringen</a></li>
+<li><a class="ext" href="https://www.dakdekkers-kosten.nl/" rel="noopener" target="_blank">Dakdekker nodig? Raadpleeg onze site!</a></li>
 </ul>
 
 <h2>Leidingsystemen</h2>
